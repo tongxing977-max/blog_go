@@ -1,0 +1,77 @@
+version: '3.8'
+
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: star_blog_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes
+    restart: unless-stopped
+
+  app:
+    build: .
+    container_name: star_blog_api
+    ports:
+      - "8080:8080"
+    environment:
+      - DB_HOST=host.docker.internal
+      - DB_PORT=3306
+      - DB_USER=root
+      - DB_PASSWORD=
+      - DB_NAME=star_blog
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - REDIS_PASSWORD=
+      - REDIS_DB=0
+      - JWT_SECRET=your_jwt_secret_key_here
+      - JWT_EXPIRES_HOURS=24
+      - SERVER_HOST=0.0.0.0
+      - SERVER_PORT=8080
+      - UPLOAD_PATH=./upload
+      - HOST_URL=http://localhost:8080
+      - LOG_LEVEL=info
+      - LOG_FILE=./logs/app.log
+      - RATE_LIMIT_REQUESTS=50
+      - RATE_LIMIT_WINDOW=60
+    volumes:
+      - ./upload:/root/upload
+      - ./logs:/root/logs
+    depends_on:
+      - redis
+    restart: unless-stopped
+
+  worker:
+    build: .
+    container_name: star_blog_worker
+    command: ["./worker"]
+    environment:
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - REDIS_PASSWORD=
+      - REDIS_DB=0
+      - LOG_LEVEL=info
+      - LOG_FILE=./logs/worker.log
+    volumes:
+      - ./upload:/root/upload
+      - ./logs:/root/logs
+    depends_on:
+      - redis
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:alpine
+    container_name: star_blog_nginx
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      - ./upload:/var/www/upload
+    depends_on:
+      - app
+    restart: unless-stopped
+
+volumes:
+  redis_data:

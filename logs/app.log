@@ -1,0 +1,53 @@
+{"level":"fatal","timestamp":"2025-09-28T14:55:28.213+0800","caller":"star_blog/main.go:31","msg":"Failed to initialize database","error":"failed to connect to database: dial tcp [::1]:3306: connectex: No connection could be made because the target machine actively refused it."}
+{"level":"info","timestamp":"2025-09-28T14:59:15.247+0800","caller":"star_blog/main.go:43","msg":"Starting Asynq worker..."}
+{"level":"info","timestamp":"2025-09-28T14:59:15.248+0800","caller":"services/queue.go:63","msg":"Starting Asynq server..."}
+{"level":"info","timestamp":"2025-09-28T14:59:15.251+0800","caller":"star_blog/main.go:57","msg":"Starting HTTP server","host":"0.0.0.0","port":"8080"}
+{"level":"info","timestamp":"2025-09-28T15:06:09.725+0800","caller":"star_blog/main.go:70","msg":"Shutting down server..."}
+{"level":"info","timestamp":"2025-09-28T15:06:09.782+0800","caller":"star_blog/main.go:80","msg":"Server exited"}
+{"level":"info","timestamp":"2025-09-28T15:15:46.107+0800","caller":"star_blog/main.go:43","msg":"Starting Asynq worker..."}
+{"level":"info","timestamp":"2025-09-28T15:15:46.108+0800","caller":"services/queue.go:63","msg":"Starting Asynq server..."}
+{"level":"info","timestamp":"2025-09-28T15:15:46.111+0800","caller":"star_blog/main.go:57","msg":"Starting HTTP server","host":"0.0.0.0","port":"8080"}
+{"level":"info","timestamp":"2025-09-28T15:16:49.497+0800","caller":"middleware/logger.go:27","msg":"HTTP Request","method":"GET","path":"/api/hello","status":200,"ip":"127.0.0.1","latency":0.000135,"user_agent":"Apifox/1.0.0 (https://apifox.com)"}
+{"level":"info","timestamp":"2025-09-28T15:35:33.675+0800","caller":"middleware/logger.go:27","msg":"HTTP Request","method":"POST","path":"/api/dweb-register/","status":404,"ip":"127.0.0.1","latency":0,"user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"}
+{"level":"info","timestamp":"2025-09-28T15:36:09.788+0800","caller":"middleware/logger.go:27","msg":"HTTP Request","method":"POST","path":"/api/dweb-register","status":404,"ip":"127.0.0.1","latency":0,"user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"}
+{"level":"info","timestamp":"2025-09-28T15:37:21.851+0800","caller":"middleware/logger.go:27","msg":"HTTP Request","method":"POST","path":"/api/dweb_register","status":200,"ip":"127.0.0.1","latency":0.5253743,"user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","timestamp":"2025-09-28T15:50:14.191+0800","caller":"star_blog/main.go:70","msg":"Shutting down server..."}
+{"level":"info","timestamp":"2025-09-28T15:50:14.697+0800","caller":"star_blog/main.go:80","msg":"Server exited"}
+{"level":"info","timestamp":"2025-09-28T15:51:05.168+0800","caller":"star_blog/main.go:43","msg":"Starting Asynq worker..."}
+{"level":"info","timestamp":"2025-09-28T15:51:05.168+0800","caller":"services/queue.go:63","msg":"Starting Asynq server..."}
+{"level":"info","timestamp":"2025-09-28T15:51:05.173+0800","caller":"star_blog/main.go:57","msg":"Starting HTTP server","host":"0.0.0.0","port":"8080"}
+{"level":"info","timestamp":"2025-09-28T15:51:26.891+0800","caller":"middleware/logger.go:27","msg":"HTTP Request","method":"POST","path":"/api/dweb_register","status":400,"ip":"127.0.0.1","latency":0.0536102,"user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","timestamp":"2025-09-28T15:58:05.669+0800","caller":"star_blog/main.go:70","msg":"Shutting down server..."}
+{"level":"info","timestamp":"2025-09-28T15:58:05.691+0800","caller":"star_blog/main.go:80","msg":"Server exited"}
+{"level":"info","timestamp":"2025-09-28T15:58:16.801+0800","caller":"star_blog/main.go:43","msg":"Starting Asynq worker..."}
+{"level":"info","timestamp":"2025-09-28T15:58:16.802+0800","caller":"services/queue.go:63","msg":"Starting Asynq server..."}
+{"level":"info","timestamp":"2025-09-28T15:58:16.805+0800","caller":"star_blog/main.go:57","msg":"Starting HTTP server","host":"0.0.0.0","port":"8080"}
+{"level":"info","timestamp":"2025-09-28T16:11:41.773+0800","caller":"star_blog/main.go:70","msg":"Shutting down server..."}
+{"level":"info","timestamp":"2025-09-28T16:11:41.881+0800","caller":"star_blog/main.go:80","msg":"Server exited"}
+{"level":"info","timestamp":"2025-09-28T16:17:25.667+0800","caller":"star_blog/main.go:43","msg":"Starting Asynq worker..."}
+{"level":"info","timestamp":"2025-09-28T16:17:25.668+0800","caller":"services/queue.go:63","msg":"Starting Asynq server..."}
+{"level":"info","timestamp":"2025-09-28T16:17:25.671+0800","caller":"star_blog/main.go:57","msg":"Starting HTTP server","host":"0.0.0.0","port":"8080"}
+{"level":"info","timestamp":"2025-09-28T16:18:20.107+0800","caller":"star_blog/main.go:43","msg":"Starting Asynq worker..."}
+{"level":"info","timestamp":"2025-09-28T16:18:20.111+0800","caller":"star_blog/main.go:57","msg":"Starting HTTP server","host":"0.0.0.0","port":"8080"}
+{"level":"info","timestamp":"2025-09-28T16:18:20.118+0800","caller":"services/queue.go:63","msg":"Starting Asynq server..."}
+{"level":"info","timestamp":"2025-09-28T16:19:03.769+0800","caller":"star_blog/main.go:43","msg":"Starting Asynq worker..."}
+{"level":"info","timestamp":"2025-09-28T16:19:03.772+0800","caller":"star_blog/main.go:57","msg":"Starting HTTP server","host":"0.0.0.0","port":"8080"}
+{"level":"info","timestamp":"2025-09-28T16:19:03.779+0800","caller":"services/queue.go:63","msg":"Starting Asynq server..."}
+{"level":"info","timestamp":"2025-09-28T16:19:49.449+0800","caller":"middleware/logger.go:27","msg":"HTTP Request","method":"POST","path":"/api/dweb_register","status":400,"ip":"127.0.0.1","latency":0.0543389,"user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","timestamp":"2025-09-28T16:20:04.206+0800","caller":"middleware/logger.go:27","msg":"HTTP Request","method":"POST","path":"/api/dweb_register","status":200,"ip":"127.0.0.1","latency":0.3378988,"user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","timestamp":"2025-09-28T16:34:08.015+0800","caller":"middleware/logger.go:27","msg":"HTTP Request","method":"POST","path":"/api/dweb_register","status":200,"ip":"127.0.0.1","latency":0.3365913,"user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","timestamp":"2025-09-28T16:37:41.987+0800","caller":"middleware/logger.go:27","msg":"HTTP Request","method":"POST","path":"/api/dweb_register","status":200,"ip":"127.0.0.1","latency":0.5466708,"user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","timestamp":"2025-09-28T17:18:14.034+0800","caller":"star_blog/main.go:57","msg":"Starting HTTP server","host":"0.0.0.0","port":"8080"}
+{"level":"info","timestamp":"2025-09-28T17:18:14.030+0800","caller":"star_blog/main.go:43","msg":"Starting Asynq worker..."}
+{"level":"info","timestamp":"2025-09-28T17:18:14.045+0800","caller":"services/queue.go:63","msg":"Starting Asynq server..."}
+{"level":"info","timestamp":"2025-09-28T17:19:47.705+0800","caller":"star_blog/main.go:43","msg":"Starting Asynq worker..."}
+{"level":"info","timestamp":"2025-09-28T17:19:47.708+0800","caller":"star_blog/main.go:57","msg":"Starting HTTP server","host":"0.0.0.0","port":"8080"}
+{"level":"info","timestamp":"2025-09-28T17:19:47.714+0800","caller":"services/queue.go:63","msg":"Starting Asynq server..."}
+{"level":"info","timestamp":"2025-09-28T17:20:02.824+0800","caller":"star_blog/main.go:43","msg":"Starting Asynq worker..."}
+{"level":"info","timestamp":"2025-09-28T17:20:02.828+0800","caller":"star_blog/main.go:57","msg":"Starting HTTP server","host":"0.0.0.0","port":"8080"}
+{"level":"info","timestamp":"2025-09-28T17:20:02.836+0800","caller":"services/queue.go:63","msg":"Starting Asynq server..."}
+{"level":"info","timestamp":"2025-09-28T17:45:17.559+0800","caller":"star_blog/main.go:43","msg":"Starting Asynq worker..."}
+{"level":"info","timestamp":"2025-09-28T17:45:17.564+0800","caller":"star_blog/main.go:57","msg":"Starting HTTP server","host":"0.0.0.0","port":"8080"}
+{"level":"info","timestamp":"2025-09-28T17:45:17.569+0800","caller":"services/queue.go:63","msg":"Starting Asynq server..."}
+{"level":"info","timestamp":"2025-09-28T17:52:28.917+0800","caller":"star_blog/main.go:70","msg":"Shutting down server..."}
+{"level":"info","timestamp":"2025-09-28T17:52:29.015+0800","caller":"star_blog/main.go:80","msg":"Server exited"}
